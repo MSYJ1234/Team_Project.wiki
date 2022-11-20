@@ -1,5 +1,5 @@
 # Welcome to the Team_Project wiki!
-동양미래대학교 정보통신공학과
+동양미래대학교 정보통신공학과 학생입니다.
 
 ![image](https://user-images.githubusercontent.com/110793635/202887137-6ac07d6d-c098-45c9-a55b-a4464bb9deb1.png)
 
